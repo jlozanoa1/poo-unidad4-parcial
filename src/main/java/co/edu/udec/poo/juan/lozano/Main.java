@@ -1,7 +1,12 @@
 package co.edu.udec.poo.juan.lozano;
 
+import co.edu.udec.poo.juan.lozano.domain.SistemaVuelos;
+import co.edu.udec.poo.juan.lozano.ui.MenuConsola;
+
 public class Main {
+
     public static void main(String[] args) {
-        System.out.println("Sistema de Control de Vuelos");
+        SistemaVuelos sistema = new SistemaVuelos();
+        new MenuConsola(sistema).iniciar();
     }
 }
